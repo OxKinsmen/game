@@ -1,0 +1,10 @@
+{
+  "name": "kinsmen-community-preview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public community preview metadata for KINSMEN. This package is intentionally not deployable.",
+  "scripts": {
+    "build": "echo \"Community preview only. Production source is intentionally not included.\" && exit 1",
+    "dev": "echo \"Community preview only. Use the live KINSMEN app.\" && exit 1"
+  }
+}
